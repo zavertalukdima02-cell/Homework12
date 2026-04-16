@@ -27,5 +27,4 @@ public class Book {
     public void setYearPublish(int yearPublish) {
         this.yearPublish = yearPublish;
     }
-
 }
