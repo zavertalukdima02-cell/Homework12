@@ -19,6 +19,4 @@ public class Author {
     public String getFullName(){
         return firstName + " " + lastName;
     }
-
-
 }
